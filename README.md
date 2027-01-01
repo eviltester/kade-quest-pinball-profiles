@@ -2,6 +2,9 @@
 
 These profiles were tested on a nine-button cabinet with a KADE miniArcade (ATmega32U2) connected directly to a Quest 3 through a USB OTG adapter.
 
+- **[Separate KADE Loader profiles](#choose-a-profile)** have been tested on Quest 3 with Pinball FX VR, Pinball FX Classic VR and Star Wars Pinball VR.
+- **[Experimental dual-mode firmware](https://github.com/eviltester/kade-quest-pinball-profiles/tree/experimental/dual-mode/firmware/dual-mode)** combines both mappings in one HEX. Hold **Pause alone for three seconds** to switch between gamepad and keyboard without reflashing. The mode switch and keyboard input worked on the physical KADE under Windows 11. In-game testing of the combined firmware on Quest is still pending.
+
 ## KADE Loader for Windows
 
 The [KADE project on GitHub](https://github.com/kadevice/KADE) hosts the [KADE Loader source code](https://github.com/kadevice/KADE/tree/master/open%20software/loader/sources) and the [Windows installer archive for version 1.1.1.0](https://github.com/kadevice/KADE/blob/master/open%20software/loader/windows%20binaries/archive/setup_v1_1_1_0.zip) used for this setup.
@@ -16,7 +19,7 @@ If Windows detects the ATmega32U2 in programming mode but KADE Loader cannot fin
 | Pinball FX Classic VR | USB/HID Joystick Encoder (Custom) | [Gamepad XML](Quest-Power-Up-Shift-test.xml) |
 | Star Wars Pinball VR | USB/HID Joystick Encoder (Custom) | [Gamepad XML](Quest-Power-Up-Shift-test.xml) |
 
-**Classic VR and Star Wars share one tested gamepad profile.** You can switch between them without reprogramming the KADE. For Pinball FX VR, load the keyboard firmware and mapping.
+**Classic VR and Star Wars share one tested gamepad profile.** You can switch between them without reprogramming the KADE. With these separate profiles, load the keyboard firmware and mapping for Pinball FX VR.
 
 In **Star Wars Pinball VR**, set the flippers to **LB/RB**, then hold **Power Up** and tap **Pause** to send **B** and save the change. See the [Star Wars setup notes](Star-Wars-Pinball-VR.md).
 
