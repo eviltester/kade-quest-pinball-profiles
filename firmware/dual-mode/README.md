@@ -2,7 +2,9 @@
 
 [Download the application HEX](kade-quest-dual-atmega32u2.hex) for the **16 MHz Minimus AVR USB 32K with an ATmega32U2**. This is a standalone build for this nine-button cabinet. The original [keyboard](../../FX-VR-Power-Up-Shift-keyboard.xml) and [gamepad](../../Quest-Power-Up-Shift-test.xml) profiles remain available for recovery.
 
-**Test status** — The separate profiles worked on the Quest 3. The combined image has passed software tests and AVR CPU simulation. Testing on the physical KADE, Windows USB and the Quest is still pending.
+**Tested on the physical KADE with Windows 11.** After flashing this HEX, Windows detected the gamepad. Holding Pause alone for three seconds switched the same board to a keyboard. The A / Launch test below produced `8`, `5`, `8`. The combined firmware also passed the control tests and AVR CPU simulation.
+
+The separate keyboard and gamepad profiles have been tested in games on Quest 3. Testing the combined HEX in those games is still pending.
 
 ## Select a mode
 
@@ -32,9 +34,15 @@ Use the [same KADE Loader and driver setup](../../README.md#kade-loader-for-wind
 2. Choose **File → Load HEX File…** and open `kade-quest-dual-atmega32u2.hex`. Both mappings are compiled into the image. XML import is for the stock profiles.
 3. Hold RESET, hold HWB (Power Up), release RESET, then release HWB. Choose **Actions → Verify Device**. The programming device should be `03EB:2FF0`. If verification fails, stop and follow the [driver guide](../../Windows-USB-driver.md).
 4. Confirm the button says **Program HEX to Device**. Click it once and wait for the success message before unplugging. Reconnect with all controls released.
-5. Open Windows Game Controllers (`joy.cpl`) and check both flippers, diagonal nudges, A, and Pause. Check that Power Up + Pause gives button 2 and Power Up + nudge controls the D-pad.
-6. Hold Pause alone for three seconds, release and wait. Try the `858` check in Notepad. Reconnect without pressing anything and check that keyboard mode persists. Switch back to gamepad the same way.
-7. On Quest, choose the mode at the home screen before opening a game. If the headset misses the USB reconnect, unplug and reconnect once with no buttons pressed. Try the cabinet's A button first in Classic and Star Wars.
+
+## Check the cabinet before connecting to Quest
+
+1. **Gamepad.** Press **Win + R**, enter `joy.cpl`, select the KADE, then choose **Properties → Test**. The flippers should light buttons 7 and 8. Check that the four nudges move the stick and that holding Power Up changes them to D-pad directions. Hold Power Up and tap Pause to check button 2 (Back).
+2. **Switch modes.** With Shift Lock off, release every button. Hold Pause alone for three seconds, release it and wait for Windows to recognise the keyboard. The KADE will disappear from Game Controllers while in keyboard mode.
+3. **Keyboard.** Open KADE Loader's Keyboard Input Tester (`C:\Program Files (x86)\KADE Loader\keytest.exe` on a default installation) or a blank Notepad window. Press A / Launch, hold Power Up and tap A / Launch, then release Power Up and press A / Launch again. Look for `8`, `5`, `8`. The flippers send `U` and `6`.
+4. **Remembered mode.** Unplug the board, reconnect with all buttons released and repeat the keyboard check. Hold Pause alone for three seconds again to return to gamepad mode. Reopen `joy.cpl` to confirm the gamepad has returned.
+
+On Quest, choose the mode at the home screen before opening a game. If the headset misses the USB reconnect, unplug and reconnect once with no buttons pressed. Try the cabinet's A button first in Classic and Star Wars.
 
 ## Return to stock
 
