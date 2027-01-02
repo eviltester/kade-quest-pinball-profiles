@@ -56,3 +56,7 @@ If the loader rejects an XML file as invalid for the selected system, check the 
 Both tested profiles use the cabinet's **Power Up** button wired to **HWB**. Hold it for Shift or double-tap it to toggle Shift Lock. Shift changes button assignments within the active firmware.
 
 The [original keyboard mapping](Saved-keyboard.xml) is a backup from before the Power Up wire moved from **B4** to **HWB**.
+
+## Similar projects
+
+If you're building a controller from scratch, take a look at CosmicMac's [ESP32 VR Pinball Controller](https://github.com/CosmicMac/ESP32-VR-Pinball-Controller). It uses a more modern ESP32-S3 development board that should be easier to get hold of than a second-hand KADE. It connects over Bluetooth and uses an MPU6050 sensor to detect physical nudges.
