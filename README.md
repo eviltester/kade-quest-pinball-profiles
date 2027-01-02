@@ -10,6 +10,8 @@ I wired all nine buttons to a **KADE miniArcade USB encoder** (ATmega32U2). It s
 
 Two buttons sit on the hinged lid, two on each side and three along the edge by the hinges. In the open cabinet, follow the USB cable to the red KADE board just right of centre.
 
+When I play pinball, I put the controller on top of a [Duronic projector stand](https://www.amazon.co.uk/dp/B0C5RZCZV2) and adjust the stand to bring the flipper buttons to a comfortable height.
+
 ## About the KADE board
 
 The [original KADE Kickstarter campaign](https://www.kickstarter.com/projects/kadevice/kade-connects-arcade-controls-to-computers-and-con) ran in late 2012. The campaign page was last updated in January 2015. You can sometimes find KADE boards second-hand. The [KADE software is open source](https://github.com/kadevice/KADE).
