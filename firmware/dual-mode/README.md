@@ -17,12 +17,7 @@ Plug in normally. The first start with no saved preference uses **gamepad**. To 
 
 A short Pause press sends Start (gamepad) or I (keyboard) on **release**. A long press switches once without sending Pause. Holding any other button during the gesture prevents a switch. The firmware leaves the LED pins as inputs, so the LEDs do not indicate mode.
 
-| Cabinet button | Gamepad | Gamepad with Power Up | Keyboard | Keyboard with Power Up |
-| --- | --- | --- | --- | --- |
-| Flippers | LB / RB | Right stick left / right | U / 6 | U / 6 |
-| A / Launch | A | X | 8 | 5 |
-| Pause | Start | B / Back | I | I |
-| Nudges up / down / left / right | Left stick | D-pad | A / S / F / D | A / S / F / D |
+The [cabinet diagram](../../README.md#button-layout-and-mappings) shows all nine buttons. See the [keyboard table](../../README.md#keyboard-mode) or [gamepad table](../../README.md#gamepad-mode) for the normal and shifted inputs.
 
 Power Up remains wired to **HWB**. Hold it for Shift or double-tap it to toggle Shift Lock. A tap used with another button does not count towards the double-tap. In [Star Wars](../../Star-Wars-Pinball-VR.md), choose **LB/RB**, then hold Power Up and tap Pause to save and back out.
 

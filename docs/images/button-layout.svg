@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-labelledby="title desc">
+<title id="title">KADE pinball controller, viewed from the player's position</title>
+<desc id="desc">The front faces the player at the bottom. From left to right the lid has Nudge up and Nudge down. On each side the flipper is nearer the player and the nudge farther away. The front buttons are Shift, Pause and Launch from left to right.</desc>
+<defs>
+<linearGradient id="lid" x1="0" y1="0" x2="0.75" y2="1"><stop offset="0.000" stop-color="#fff5df"/><stop offset="0.500" stop-color="#f8e8ce"/><stop offset="1.000" stop-color="#f7e4c6"/></linearGradient>
+<linearGradient id="panel" x2="0%" y2="100%"><stop offset="0.000" stop-color="#c99d6e"/><stop offset="0.250" stop-color="#e4c092"/><stop offset="0.500" stop-color="#edcda5"/><stop offset="0.750" stop-color="#f2d7b0"/><stop offset="1.000" stop-color="#e2bd90"/></linearGradient>
+<linearGradient id="lip" x2="0%" y2="100%"><stop offset="0.000" stop-color="#fdf2de"/><stop offset="0.500" stop-color="#eaceaa"/><stop offset="1.000" stop-color="#e1bb89"/></linearGradient>
+<linearGradient id="outer" x2="0%" y2="100%"><stop offset="0.000" stop-color="#125b96"/><stop offset="0.500" stop-color="#003f80"/><stop offset="1.000" stop-color="#003561"/></linearGradient>
+<linearGradient id="bezel" x2="0%" y2="100%"><stop offset="0.000" stop-color="#8adaff"/><stop offset="0.333" stop-color="#209df8"/><stop offset="0.667" stop-color="#0077d3"/><stop offset="1.000" stop-color="#0a65bf"/></linearGradient>
+<linearGradient id="rim" x2="0%" y2="100%"><stop offset="0.000" stop-color="#004590"/><stop offset="0.500" stop-color="#0064c3"/><stop offset="1.000" stop-color="#53befc"/></linearGradient>
+<linearGradient id="cap" x2="0%" y2="100%"><stop offset="0.000" stop-color="#33b3ff"/><stop offset="0.333" stop-color="#0b92f0"/><stop offset="0.667" stop-color="#0573d5"/><stop offset="1.000" stop-color="#0065be"/></linearGradient>
+<linearGradient id="edge" x2="0%" y2="100%"><stop offset="0.000" stop-color="#035598"/><stop offset="0.250" stop-color="#90d8ff"/><stop offset="0.500" stop-color="#279fee"/><stop offset="0.750" stop-color="#0467ba"/><stop offset="1.000" stop-color="#003e78"/></linearGradient>
+<linearGradient id="edgecap" x2="0%" y2="100%"><stop offset="0.000" stop-color="#075395"/><stop offset="0.250" stop-color="#44b6fd"/><stop offset="0.500" stop-color="#0e8fe9"/><stop offset="0.750" stop-color="#0063bd"/><stop offset="1.000" stop-color="#063b72"/></linearGradient>
+<g id="button">
+  <ellipse cx="2" cy="6" rx="45" ry="45" fill="#925613" opacity="0.17"/>
+  <circle cy="2" r="43" fill="url(#outer)" stroke="#073e69" stroke-width="1.6"/>
+  <circle cy="-1" r="42" fill="url(#bezel)" stroke="#075d9a" stroke-width="1.5"/>
+  <circle cy="-1" r="34.5" fill="url(#rim)"/>
+  <circle cy="-2" r="32" fill="#054f9d"/>
+  <circle cy="-6" r="31.6" fill="url(#cap)" stroke="#005ea8" stroke-width="1.8"/>
+  <path d="M-26 -18 A29 29 0 0 1 17 -30" fill="none" stroke="#b8e9ff" stroke-linecap="round" stroke-width="3" opacity=".85"/>
+  <path d="M-20 16 Q-1 31 19 16" fill="none" stroke="#78ceff" stroke-width="1.4" opacity=".46"/>
+</g>
+<g id="side">
+  <rect x="-15" y="-37" width="19" height="74" rx="7" fill="url(#edge)" stroke="#074a82" stroke-width="2"/>
+  <rect x="-19" y="-30" width="6" height="60" rx="2.5" fill="#01487e"/>
+  <path d="M-17 -28H-26Q-34 -28 -34 0T-26 28H-17Z" fill="url(#edgecap)" stroke="#055598" stroke-width="2"/>
+  <path d="M-30 -17Q-29 -24 -25 -24H-20" fill="none" stroke="#c0efff" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g id="pointer">
+ <circle r="6.7" fill="#fff"/>
+ <circle r="5" fill="#135e86"/>
+</g>
+</defs>
+<rect width="1200" height="730" fill="#f8fafc" rx="20"/>
+<g fill="#24394b">
+  <rect x="299" y="156" width="602" height="448" rx="30" opacity=".035"/>
+  <rect x="305" y="155" width="590" height="443" rx="21" opacity=".06"/>
+  <rect x="310" y="148" width="580" height="445" rx="14" opacity=".09"/>
+</g>
+<use xlink:href="#side" transform="translate(310 268) "/><use xlink:href="#side" transform="translate(890 268) scale(-1 1)"/>
+<use xlink:href="#side" transform="translate(310 379) "/><use xlink:href="#side" transform="translate(890 379) scale(-1 1)"/>
+<rect x="310" y="420" width="580" height="165" rx="9" fill="url(#panel)" stroke="#77573e" stroke-width="2.5"/>
+<g fill="#d2a776" stroke="#bd915f" stroke-width="1"><path d="M310 477h15v19h-15m580 -19h-15v19h15"/>
+<path d="M310 515h15v19h-15m580 -19h-15v19h15"/>
+<path d="M310 553h15v19h-15m580 -19h-15v19h15"/></g>
+<g fill="none" stroke="#b38050" stroke-width="1.35" opacity=".24">
+<path d="M328 476q96 -4 240 0t302 2"/>
+<path d="M328 505q96 -4 240 0t302 2"/>
+<path d="M328 534q96 -4 240 0t302 2"/>
+<path d="M328 563q96 -4 240 0t302 2"/>
+</g>
+<path d="M320 578h560" fill="none" stroke="#f4dcb8" stroke-width="2"/>
+<rect x="310" y="421" width="580" height="37" rx="5" fill="url(#lip)" stroke="#76543a" stroke-width="2.5"/>
+<path d="M312 446h576 M312 452h576" stroke="#c29b6a" stroke-width="1.6"/>
+<rect x="310" y="120" width="580" height="319" rx="10" fill="url(#lid)" stroke="#755b42" stroke-width="2.6"/>
+<g fill="none" stroke="#bc8d53" stroke-width="1.3" opacity=".19">
+<path d="M313 142 q92 0 230 7 t207 0 t142 0"/>
+<path d="M313 167 q92 11 230 5 t207 0 t142 -11"/>
+<path d="M313 192 q92 -1 230 0 t207 0 t142 1"/>
+<path d="M313 217 q92 -11 230 -5 t207 0 t142 11"/>
+<path d="M313 242 q92 1 230 -7 t207 0 t142 -1"/>
+<path d="M313 267 q92 11 230 -5 t207 0 t142 -11"/>
+<path d="M313 292 q92 -2 230 1 t207 0 t142 2"/>
+<path d="M313 317 q92 -11 230 5 t207 0 t142 11"/>
+<path d="M313 342 q92 3 230 7 t207 0 t142 -3"/>
+<path d="M313 367 q92 11 230 4 t207 0 t142 -11"/>
+<path d="M313 392 q92 -3 230 -1 t207 0 t142 3"/>
+<path d="M313 417 q92 -10 230 -6 t207 0 t142 10"/>
+<path d="M325 300Q427 296 505 292T602 295T737 303H881 M469 294q68 -13 94 -2t105 7"/>
+</g>
+<rect x="315" y="125" width="570" height="309" rx="7" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="2"/>
+<use xlink:href="#button" transform="translate(423 224) scale(1 .85)"/>
+<use xlink:href="#button" transform="translate(777 224) scale(1 .85)"/>
+<use xlink:href="#button" transform="translate(417 521) scale(.92 .77)"/>
+<use xlink:href="#button" transform="translate(600 521) scale(.92 .77)"/>
+<use xlink:href="#button" transform="translate(783 521) scale(.92 .77)"/>
+<g fill="none" stroke="#135e86" stroke-width="2.6" stroke-linecap="round">
+  <path d="M423 80V169 M777 80V169 M217 268H261 M217 379H261 M983 268H939 M983 379H939 M417 569V617 M600 569V617 M783 569V617"/>
+</g>
+<use xlink:href="#pointer" transform="translate(423 169) "/>
+<use xlink:href="#pointer" transform="translate(777 169) "/>
+<use xlink:href="#pointer" transform="translate(261 268) "/>
+<use xlink:href="#pointer" transform="translate(261 379) "/>
+<use xlink:href="#pointer" transform="translate(939 268) "/>
+<use xlink:href="#pointer" transform="translate(939 379) "/>
+<use xlink:href="#pointer" transform="translate(417 569) "/>
+<use xlink:href="#pointer" transform="translate(600 569) "/>
+<use xlink:href="#pointer" transform="translate(783 569) "/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="29" text-anchor="middle" fill="#132e47">
+ <text x="423" y="61">Nudge up</text>
+ <text x="777" y="61">Nudge down</text>
+ <g text-anchor="end">
+  <text x="201" y="278">Nudge left</text>
+  <text x="201" y="389">Left flipper</text>
+ </g>
+ <g text-anchor="start">
+  <text x="999" y="278">Nudge right</text>
+  <text x="999" y="389">Right flipper</text>
+ </g>
+ <text x="417" y="654">Shift</text>
+ <text x="600" y="654">Pause</text>
+ <text x="783" y="654">Launch</text>
+ <text x="600" y="702" font-size="19" letter-spacing="3" fill="#48677f">FRONT  /  PLAYER SIDE</text>
+</g>
+<path d="M310 695H451 M749 695H890" stroke="#b3c7d5" stroke-width="2" fill="none"/>
+</svg>

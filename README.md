@@ -23,6 +23,50 @@ This repository contains the firmware and button mappings I use in the controlle
 - **[Dual-mode firmware](firmware/dual-mode/README.md)** combines both mappings in one HEX. Use **keyboard** mode for Pinball FX VR and **gamepad** mode for Pinball FX Classic VR and Star Wars Pinball VR. At the Quest home screen, hold **Pause alone for three seconds** to switch modes without reflashing.
 - **[Separate KADE Loader profiles](#choose-a-profile)** let you install one mapping at a time using the XML files below.
 
+## Button layout and mappings
+
+The diagram shows the cabinet from the player's position. On each side, the flipper button is nearer to you and the nudge button is farther back. From left to right, the front buttons are **Shift**, **Pause** and **Launch**.
+
+![Player's view of the cabinet. Nudge up is on the left of the lid and Nudge down on the right. The side nudges sit behind the flippers. Shift, Pause and Launch are on the front.](docs/images/button-layout.svg)
+
+### Power Up and Shift
+
+I called the front-left button **Power Up** because the early [keyboard controls for Pinball FX on Quest](https://pinball-docs.clevelandsoftwaredesign.com/docs/PinOne/Bluetooth/meta-quest/#keyboard-mapping-for-pinball-fx) listed a Power Up action on the `5` key. I originally wired that button to **B4** to send `5`. I've kept the [original keyboard mapping](Saved-keyboard.xml) as a backup.
+
+I moved the wire from **B4** to **HWB** so the same button could act as **Shift** in both modes. Hold it while pressing another button to use the **With Shift** column, or double-tap it to toggle Shift Lock. In keyboard mode, **Shift + Launch** still sends `5`.
+
+### Keyboard mode
+
+Use this mapping for **Pinball FX VR**.
+
+| Position | Button | Normal key | With Shift |
+| --- | --- | --- | --- |
+| Left side, near | Left flipper | `U` | `U` |
+| Left side, far | Nudge left | `F` | `F` |
+| Right side, near | Right flipper | `6` | `6` |
+| Right side, far | Nudge right | `D` | `D` |
+| Front left | Shift (Power Up) | Modifier | — |
+| Front centre | Pause | `I` | `I` |
+| Front right | Launch | `8` | `5` |
+| Top left | Nudge up | `A` | `A` |
+| Top right | Nudge down | `S` | `S` |
+
+### Gamepad mode
+
+Use this mapping for **Pinball FX Classic VR** and **Star Wars Pinball VR**.
+
+| Position | Button | Normal input | With Shift |
+| --- | --- | --- | --- |
+| Left side, near | Left flipper | LB | Right stick left |
+| Left side, far | Nudge left | Left stick left | D-pad left |
+| Right side, near | Right flipper | RB | Right stick right |
+| Right side, far | Nudge right | Left stick right | D-pad right |
+| Front left | Shift (Power Up) | Modifier | — |
+| Front centre | Pause | Start | B / Back |
+| Front right | Launch | A | X |
+| Top left | Nudge up | Left stick up | D-pad up |
+| Top right | Nudge down | Left stick down | D-pad down |
+
 ## KADE Loader for Windows
 
 The [KADE project on GitHub](https://github.com/kadevice/KADE) hosts the [KADE Loader source code](https://github.com/kadevice/KADE/tree/master/open%20software/loader/sources) and the [Windows installer archive for version 1.1.1.0](https://github.com/kadevice/KADE/blob/master/open%20software/loader/windows%20binaries/archive/setup_v1_1_1_0.zip) used for this setup.
@@ -50,12 +94,6 @@ In **Star Wars Pinball VR**, set the flippers to **LB/RB**, then hold **Power Up
 5. Choose **Program KADE with Selected Firmware**. Wait for success before reconnecting the KADE to the headset.
 
 If the loader rejects an XML file as invalid for the selected system, check the firmware column above. The firmware identifier in the XML must match the selected encoder.
-
-## Power Up and Shift
-
-Both tested profiles use the cabinet's **Power Up** button wired to **HWB**. Hold it for Shift or double-tap it to toggle Shift Lock. Shift changes button assignments within the active firmware.
-
-The [original keyboard mapping](Saved-keyboard.xml) is a backup from before the Power Up wire moved from **B4** to **HWB**.
 
 ## Similar projects
 
