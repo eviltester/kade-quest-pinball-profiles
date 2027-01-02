@@ -1,6 +1,6 @@
 # Dual-mode firmware for the KADE miniArcade
 
-[Download the application HEX](kade-quest-dual-atmega32u2.hex) for the **16 MHz Minimus AVR USB 32K with an ATmega32U2**. This is a standalone build for this nine-button cabinet. The original [keyboard](../../FX-VR-Power-Up-Shift-keyboard.xml) and [gamepad](../../Quest-Power-Up-Shift-test.xml) profiles remain available for recovery.
+[Download the application HEX](kade-quest-dual-atmega32u2.hex) for the **16 MHz Minimus AVR USB 32K with an ATmega32U2**. This build combines the keyboard and gamepad mappings for my [nine-button Quest 3 pinball controller](../../README.md). The original [keyboard](../../FX-VR-Power-Up-Shift-keyboard.xml) and [gamepad](../../Quest-Power-Up-Shift-test.xml) profiles remain available for recovery.
 
 **Tested in all three games on Meta Quest 3.** With this HEX installed on the nine-button KADE cabinet, Pinball FX VR worked in **keyboard** mode. Pinball FX Classic VR and Star Wars Pinball VR both worked in **gamepad** mode.
 

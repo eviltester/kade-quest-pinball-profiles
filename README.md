@@ -1,6 +1,22 @@
-# KADE pinball profiles for Meta Quest 3
+# A custom pinball controller for Meta Quest 3
 
-Both the separate KADE Loader profiles and the combined dual-mode firmware worked in all three games on Meta Quest 3. The test cabinet has nine buttons and a KADE miniArcade (ATmega32U2) connected directly to the headset through a USB OTG adapter.
+I built this wooden controller to play virtual pinball on my Meta Quest 3 with real arcade buttons. With the headset on, I can find the flipper buttons by feel, launch the ball and nudge the table in four directions. I also use **Pause** to switch modes and **Power Up** as a Shift button for menu controls.
+
+I wired all nine buttons to a **KADE miniArcade USB encoder** (ATmega32U2). It sends each button press to the headset as keyboard or gamepad input. A USB OTG adapter connects the controller directly to the Quest 3, so I can play without a PC or a powered USB hub.
+
+| Finished controller | Inside the cabinet |
+| :---: | :---: |
+| [![Wooden controller with blue arcade buttons, green labels and a USB cable](docs/images/quest-3-pinball-controller.jpg)](docs/images/quest-3-pinball-controller.jpg) | [![Open cabinet showing the nine button switches and their wiring to the KADE USB encoder](docs/images/quest-3-pinball-wiring.jpg)](docs/images/quest-3-pinball-wiring.jpg) |
+
+Two buttons sit on the hinged lid, two on each side and three along the edge by the hinges. In the open cabinet, follow the USB cable to the red KADE board just right of centre.
+
+## About the KADE board
+
+The [original KADE Kickstarter campaign](https://www.kickstarter.com/projects/kadevice/kade-connects-arcade-controls-to-computers-and-con) ran in late 2012. The campaign page was last updated in January 2015. You can sometimes find KADE boards second-hand. The [KADE software is open source](https://github.com/kadevice/KADE).
+
+## Firmware and button mappings
+
+This repository contains the firmware and button mappings I use in the controller. I tested both options below in all three games on Quest 3.
 
 - **[Dual-mode firmware](firmware/dual-mode/README.md)** combines both mappings in one HEX. Use **keyboard** mode for Pinball FX VR and **gamepad** mode for Pinball FX Classic VR and Star Wars Pinball VR. At the Quest home screen, hold **Pause alone for three seconds** to switch modes without reflashing.
 - **[Separate KADE Loader profiles](#choose-a-profile)** let you install one mapping at a time using the XML files below.
