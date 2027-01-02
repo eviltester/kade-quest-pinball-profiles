@@ -30,7 +30,7 @@ Windows had detected the bootloader. Device Manager showed [Code 52](https://lea
 
 In Device Manager, **ATmega32U2 DFU** should now report that it is working properly. On our PC, the driver provider was **libusb-win32** and the version was **1.4.0.0**.
 
-In KADE Loader, choose **Actions → Verify Device** again. Once it succeeds, [continue with the selected profile](README.md#load-a-mapping). If it still fails, check the device ID and driver status again before trying to program the board.
+In KADE Loader, choose **Actions → Verify Device** again. Once it succeeds, continue with the [dual-mode HEX](firmware/dual-mode/README.md#install-and-check-on-windows) or your [selected XML profile](README.md#load-a-mapping). If it still fails, check the device ID and driver status again before trying to program the board.
 
 ### Optional read-only check
 
