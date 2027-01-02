@@ -1,4 +1,4 @@
-# Experimental dual-mode firmware for the KADE miniArcade
+# Dual-mode firmware for the KADE miniArcade
 
 [Download the application HEX](kade-quest-dual-atmega32u2.hex) for the **16 MHz Minimus AVR USB 32K with an ATmega32U2**. This is a standalone build for this nine-button cabinet. The original [keyboard](../../FX-VR-Power-Up-Shift-keyboard.xml) and [gamepad](../../Quest-Power-Up-Shift-test.xml) profiles remain available for recovery.
 
@@ -46,7 +46,7 @@ On Quest, choose the mode at the home screen before opening a game. If the heads
 
 ## Return to stock
 
-Reopen KADE Loader, select the original keyboard or joystick firmware and use **Customise → Import** with its matching [tested XML](../../README.md#choose-a-profile). Save, enter programming mode with RESET and HWB, verify, then use **Program KADE with Selected Firmware**. This also works if the experimental application does not enumerate, provided the stock DFU bootloader is intact.
+Reopen KADE Loader, select the original keyboard or joystick firmware and use **Customise → Import** with its matching [tested XML](../../README.md#choose-a-profile). Save, enter programming mode with RESET and HWB, verify, then use **Program KADE with Selected Firmware**. If Windows can't detect the dual-mode firmware, you can still restore a profile as long as the stock DFU bootloader is intact.
 
 The HEX contains application flash only, below `0x7000`. It contains no bootloader, fuse or EEPROM image. At runtime only the final two EEPROM bytes (`0x3FE` and `0x3FF`) store the mode and validity tag. The loader may rewrite its own mapping data when flashing. Always keep the XML files.
 
