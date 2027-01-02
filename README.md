@@ -2,7 +2,7 @@
 
 Both the separate KADE Loader profiles and the combined dual-mode firmware worked in all three games on Meta Quest 3. The test cabinet has nine buttons and a KADE miniArcade (ATmega32U2) connected directly to the headset through a USB OTG adapter.
 
-- **[Experimental dual-mode firmware](https://github.com/eviltester/kade-quest-pinball-profiles/tree/experimental/dual-mode/firmware/dual-mode)** combines both mappings in one HEX. Use **keyboard** mode for Pinball FX VR and **gamepad** mode for Pinball FX Classic VR and Star Wars Pinball VR. At the Quest home screen, hold **Pause alone for three seconds** to switch modes without reflashing.
+- **[Dual-mode firmware](https://github.com/eviltester/kade-quest-pinball-profiles/tree/a07a09d9b89d97e83a0db50baf8f1532947506d9/firmware/dual-mode)** combines both mappings in one HEX. Use **keyboard** mode for Pinball FX VR and **gamepad** mode for Pinball FX Classic VR and Star Wars Pinball VR. At the Quest home screen, hold **Pause alone for three seconds** to switch modes without reflashing.
 - **[Separate KADE Loader profiles](#choose-a-profile)** let you install one mapping at a time using the XML files below.
 
 ## KADE Loader for Windows
